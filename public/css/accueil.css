@@ -58,3 +58,18 @@
   transform: scale(1.05);
   box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
 }
+/* Téléphones : la vidéo passe sous le texte au lieu de flotter par-dessus */
+@media (max-width: 768px) {
+  .video-fondu {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .video-fondu:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}

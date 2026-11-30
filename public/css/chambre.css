@@ -213,3 +213,64 @@
 }
 
 
+
+/* ===== Tablettes et téléphones : une seule colonne ===== */
+@media (max-width: 991.98px) {
+  .section-chambre {
+    grid-template-columns: 1fr;
+    height: auto;
+    overflow: visible;
+    padding-top: 0;
+  }
+
+  .chambre-texte {
+    padding: 1.5rem 1.25rem 3.5rem; /* place pour les points du diaporama */
+  }
+
+  .chambre-image {
+    height: 60vw;
+    min-height: 260px;
+    max-height: 480px;
+  }
+
+  /* le dégradé latéral n'a plus de sens quand le texte est au-dessus */
+  .chambre-image .degrade-gauche {
+    display: none;
+  }
+
+  .chambre-aside {
+    padding: 1.5rem 1.25rem;
+    gap: 2rem;
+  }
+
+  .tarifs h3,
+  .disponibilites h3 {
+    text-align: center;
+  }
+
+  .tarifs .details {
+    text-align: center;
+  }
+
+  .disponibilites .ui-datepicker {
+    margin: 0 auto;
+  }
+
+  .avis-client {
+    height: auto;
+    min-height: 220px;
+    padding: 1.5rem 1.25rem;
+  }
+
+  .avis blockquote {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .tarifs th,
+  .tarifs td {
+    padding: 0.35rem;
+    font-size: 0.9rem;
+  }
+}

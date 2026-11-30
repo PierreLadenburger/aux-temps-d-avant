@@ -53,3 +53,15 @@ body {
     margin-bottom: 0px;
 
 }
+/* Téléphones : la carte ne prend plus tout l'écran */
+@media (max-width: 991.98px) {
+  .carte {
+    height: 50vh;
+    min-height: 300px;
+  }
+
+  .carte-container {
+    position: static;
+    margin-bottom: 20px;
+  }
+}

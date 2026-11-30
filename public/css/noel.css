@@ -42,3 +42,7 @@ img.zoom {
 .modal-footer{
     display:none;
 }
+/* la vidéo garde ses proportions au lieu des 631px de hauteur fixes */
+.video {
+    height: auto;
+}

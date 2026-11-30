@@ -141,7 +141,8 @@ p {
 
 form {
     margin: 0 auto;
-    width: 450px;
+    width: 100%;
+    max-width: 450px;
     height: 50%;
 }
 
@@ -269,4 +270,68 @@ td {
     width: 25% !important;
     display: inline flow-root list-item !important;
     text-align: center !important;
+}
+
+/* ===== Téléphones et petites tablettes ===== */
+@media (max-width: 768px) {
+  /* Accueil : on empile image, texte puis vidéo au lieu des colonnes 30% / 70% */
+  .section-fondu {
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+  }
+
+  .images-fondu {
+    order: -1;
+    position: relative;
+    width: 100%;
+    height: 55vh;
+  }
+
+  .texte {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    padding: 1.5rem 1.25rem 1rem;
+    font-size: 16px;
+  }
+
+  .texte p span {
+    margin-left: 1.5rem !important;
+  }
+
+  /* le dégradé passe en bas de l'image pour se fondre dans le texte */
+  .degrade-gauche {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 35%;
+    background: linear-gradient(to bottom, transparent, #231f1c);
+  }
+
+  .points {
+    position: static;
+    transform: none;
+    justify-content: center;
+    margin: 1rem 0 0;
+  }
+
+  .bg-dark {
+    font-size: 18px;
+  }
+
+  /* menu déplié : pas de bordure / gros retrait sur chaque lien */
+  .navbar-collapse .nav-link {
+    border-left: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .titre {
+    font-size: 26px;
+  }
+
+  .menu-admin-item {
+    width: 50% !important;
+  }
 }
