@@ -99,18 +99,27 @@ body {
   }
 
   .texte {
+    width: 40%;
     overflow-y: auto;
     height: 100vh; /* scroll interne dans la colonne texte */
     padding-left: 2rem;
+    padding-right: 1.5rem;
     padding-bottom: 2rem;
-    font-size: 14px;
+    font-size: 15px;
     box-sizing: border-box;
   }
 
   .images-fondu {
+    width: 60%;
     position: sticky; /* l'image reste visible pendant le scroll du texte */
     top: 0;
     height: 100vh;
+  }
+
+  /* les points restent sous la colonne texte, plus étroite qu'en grand écran */
+  .points {
+    left: 20%;
+    transform: translateX(-50%);
   }
 
   .video-fondu {
@@ -272,8 +281,8 @@ td {
     text-align: center !important;
 }
 
-/* ===== Téléphones et petites tablettes ===== */
-@media (max-width: 768px) {
+/* ===== Téléphones et tablettes ===== */
+@media (max-width: 991.98px) {
   /* Accueil : on empile image, texte puis vidéo au lieu des colonnes 30% / 70% */
   .section-fondu {
     flex-direction: column;

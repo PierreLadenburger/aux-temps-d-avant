@@ -58,8 +58,18 @@
   transform: scale(1.05);
   box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
 }
-/* Téléphones : la vidéo passe sous le texte au lieu de flotter par-dessus */
-@media (max-width: 768px) {
+/* Écrans moyens : vidéo plus discrète pour ne pas masquer la photo */
+@media (max-width: 1400px) {
+  .video-fondu {
+    width: 320px;
+    height: 180px;
+    bottom: 15px;
+    right: 15px;
+  }
+}
+
+/* Téléphones et tablettes : la vidéo passe sous le texte au lieu de flotter par-dessus */
+@media (max-width: 991.98px) {
   .video-fondu {
     position: static;
     display: block;

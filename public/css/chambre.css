@@ -214,6 +214,53 @@
 
 
 
+/* ===== Écrans moyens : texte + photos en haut, tarifs + calendrier dessous ===== */
+@media (min-width: 992px) and (max-width: 1400px) {
+  .section-chambre {
+    grid-template-columns: minmax(300px, 1fr) 1.6fr;
+    grid-template-areas:
+      "texte image"
+      "aside aside";
+    height: auto;
+    overflow: visible;
+  }
+
+  .chambre-texte {
+    grid-area: texte;
+    min-height: 60vh;
+    padding-bottom: 3.5rem; /* place pour les points du diaporama */
+  }
+
+  .chambre-image {
+    grid-area: image;
+    height: auto;
+    min-height: 60vh;
+  }
+
+  .chambre-aside {
+    grid-area: aside;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .tarifs {
+    flex: 0 1 420px;
+  }
+
+  .tarifs h3,
+  .disponibilites h3,
+  .tarifs .details {
+    text-align: center;
+  }
+
+  .avis-client {
+    height: auto;
+    min-height: 200px;
+  }
+}
+
 /* ===== Tablettes et téléphones : une seule colonne ===== */
 @media (max-width: 991.98px) {
   .section-chambre {
@@ -246,6 +293,12 @@
   .tarifs h3,
   .disponibilites h3 {
     text-align: center;
+  }
+
+  .tarifs {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
   }
 
   .tarifs .details {
